@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="fieldnotes-name" content="" data-display-name>
+  <meta name="theme-color" content="#10141C">
+  <meta name="description" content="Fieldnotes Studio is your Galaxy A17 photography, cinematography and editing practice workspace.">
+  <title>Fieldnotes Studio</title>
+  <link rel="manifest" href="./manifest.webmanifest" crossorigin="use-credentials">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/studio-apple.png">
+  <link rel="icon" type="image/png" href="./icons/studio-192.png">
+  <link rel="stylesheet" href="./vendor/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Studio navigation"></aside>
+    <div class="workspace">
+      <header id="topbar" class="topbar"></header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <p id="toast" class="toast" role="status" aria-live="polite" hidden></p>
+  <dialog id="install-help" class="install-help" aria-labelledby="install-title">
+    <h2 id="install-title">Install Fieldnotes</h2>
+    <p>Open Fieldnotes in your phone’s browser and sign in with your ChatGPT account.</p>
+    <ul>
+      <li><strong>Android in Chrome</strong> Open the menu, then select Install app or Add to Home screen.</li>
+      <li><strong>iPhone in Safari</strong> Tap Share, then Add to Home Screen. Turn on Open as Web App if shown.</li>
+    </ul>
+    <div class="button-row">
+      <a class="button small primary" id="open-app-browser" target="_blank" rel="noopener" hidden>Open in browser</a>
+      <button class="button small" id="close-install-help" type="button">Done</button>
+    </div>
+  </dialog>
+  <noscript><p class="notice">Enable JavaScript to open the lessons and track your practice.</p></noscript>
+</body>
+</html>
