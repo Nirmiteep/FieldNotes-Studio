@@ -1,7 +1,8 @@
 # Fieldnotes Studio in TypeScript
 
-A separate rebuild of the Galaxy A17 photography, cinematography, and editing PWA. The Y2K interface, lesson content, model weights, and browser storage keys come from the Fieldnotes release.
+**Fieldnotes Studio** is a TypeScript progressive web app that teaches photography, filmmaking, and editing using a Samsung Galaxy A17. Its Y2K digital-camera interface pairs short lessons and interactive quizzes with shooting assignments, progress tracking, and portfolio milestones.
 
+Learners can capture photos and videos in the browser, edit photos, preview video trims and color grades, and plan shoots around weather and natural light. An on-device machine-learning model flags likely blur, underexposure, and overexposure, giving learners specific details to check before their next shoot.
 ## Open the included preview
 
 With Node.js 22 or later, run this in the extracted folder:
